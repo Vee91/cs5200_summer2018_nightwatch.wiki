@@ -37,7 +37,7 @@ Our website allows users to search and compare different itineraries from variou
 ### User-Domain object relation:
 1. Passenger books ticket
 2. Passenger travels to destination airport
-3. Pilots flies the plane
+3. Pilots and Flight attendants are assigned to planes
 4. User searches itinerary 
 
 ### Domain-Domain relation:
