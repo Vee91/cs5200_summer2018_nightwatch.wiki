@@ -44,3 +44,6 @@ Our website allows users to search and compare different itineraries from variou
 1. Airplanes fly to airpot
 2. Airplanes have tickets
 3. Itinerary consists of airplanes and airports
+
+## API usage:
+Our website uses third party API to search flights and destinations. Find itineraries and compare them. Extensively search flight details and compare prices. It also allows users to search for low fare tickets and destination information. It is also used to give airport suggestions while inputting source and destination airports.
